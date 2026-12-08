@@ -36,7 +36,7 @@ const programs: AdultProgram[] = [
   {
     title: "Costa Rica: Top of the World",
     theme: "Adventure",
-    metaTag: "Adults Only",
+    metaTag: "10 Days",
     durationDays: 10,
     destination: "Costa Rica",
     popularityRank: 1,
