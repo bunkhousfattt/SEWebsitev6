@@ -196,7 +196,7 @@ export default function YouthTrips() {
     <>
       <section className="page-hero">
         <HeroVideo
-          label="Aerial drone shot soaring over a lush forest canopy and cascading mountain waterfall"
+          label="Aerial drone gliding across a lush green river valley and forested mountain ridges"
           poster={heroMedia.poster}
           src={heroMedia.video}
         />

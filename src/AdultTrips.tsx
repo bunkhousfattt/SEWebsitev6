@@ -85,7 +85,7 @@ const programs: AdultProgram[] = [
     destination: "Germany & France",
     popularityRank: 4,
     image: images.alsace,
-    alt: "Colorful half-timbered houses reflected in a canal in Colmar, Alsace",
+    alt: "Colorful half-timbered façades in La Petite Venise, Colmar, Alsace",
     description:
       "Explore identity, history, and shared culture across 12 days in Bavaria and Alsace, tracing medieval trade routes along the Danube to the storied vineyards and cathedrals of the Franco-German borderlands.",
     url: "https://scholasticexpeditions.org/discover/trip/6yw9rqeye3d2qz2atr7hsc334snkxtq",
@@ -176,7 +176,7 @@ export default function AdultTrips() {
     <>
       <section className="page-hero adult-hero">
         <HeroVideo
-          label="Aerial drone flight over green alpine valleys and peaks in the Bavarian Alps"
+          label="Aerial drone flying over snow-dusted alpine evergreen forest canyon slopes"
           poster={heroMedia.poster}
           src={heroMedia.video}
         />

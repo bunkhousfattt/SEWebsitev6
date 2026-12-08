@@ -100,7 +100,7 @@ export default function AboutPage() {
     <>
       <section className="about-hero">
         <HeroVideo
-          label="Aerial drone view of a volcanic island lagoon and Atlantic coastline in the Azores"
+          label="Aerial drone orbiting a coastal lighthouse overlooking blue ocean cliffs"
           poster={heroMedia.poster}
           src={heroMedia.video}
         />

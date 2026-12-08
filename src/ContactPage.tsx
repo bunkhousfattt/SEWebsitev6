@@ -31,7 +31,7 @@ export default function ContactPage() {
     <>
       <section className="page-hero contact-hero">
         <HeroVideo
-          label="Aerial drone view overlooking Catalina Island cove and Pacific coastline in California"
+          label="Aerial drone overlooking a clear turquoise island cove and rocky pine coastline"
           poster={heroMedia.poster}
           src={heroMedia.video}
         />

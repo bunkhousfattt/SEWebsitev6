@@ -16,7 +16,7 @@ const heroMedia = {
 const images = {
   mission: `${assets}/real/field-learning.jpg`,
   community: `${assets}/real/expedition-forest.jpg`,
-  innovation: `${assets}/real/boston-innovation.jpg`,
+  innovation: `${assets}/real/sf-bay-innovation.jpg`,
   environment: `${assets}/real/mountain-hikers.jpg`,
   marine: `${assets}/real/galapagos-turtle.jpg`,
   cuba: `${assets}/real/cuba-street.jpg`,
@@ -80,7 +80,7 @@ const themes = [
   {
     title: "Innovation",
     image: images.innovation,
-    alt: "Boston skyline across the Charles River, a center for innovation and leadership programs",
+    alt: "Golden Gate Bridge rising above coastal fog in the San Francisco Bay Area",
     icon: icons.lightbulb,
     text: "Learn innovation, entrepreneurship, and leadership in the thriving hubs of the San Francisco Bay Area and New England Boston Region.",
   },
@@ -121,7 +121,7 @@ function LandingPage() {
     <>
       <section className="hero">
         <HeroVideo
-          label="Aerial drone flight over emerald coastal cliffs and ocean waves"
+          label="Aerial drone flight over turquoise ocean water toward a green island"
           poster={heroMedia.poster}
           src={heroMedia.video}
         />
