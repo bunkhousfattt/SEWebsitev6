@@ -195,11 +195,7 @@ export default function YouthTrips() {
   return (
     <>
       <section className="page-hero">
-        <HeroVideo
-          label="Aerial drone gliding across a lush green river valley and forested mountain ridges"
-          poster={heroMedia.poster}
-          src={heroMedia.video}
-        />
+        <HeroVideo poster={heroMedia.poster} src={heroMedia.video} />
         <div className="page-hero-overlay" />
         <div className="page-hero-content container">
           <p className="eyebrow eyebrow-on-dark">Expedition Registry</p>

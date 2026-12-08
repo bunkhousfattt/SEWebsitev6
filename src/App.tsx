@@ -120,11 +120,7 @@ function LandingPage() {
   return (
     <>
       <section className="hero">
-        <HeroVideo
-          label="Aerial drone flight over turquoise ocean water toward a green island"
-          poster={heroMedia.poster}
-          src={heroMedia.video}
-        />
+        <HeroVideo poster={heroMedia.poster} src={heroMedia.video} />
         <div className="hero-shade" />
         <div className="hero-inner container">
           <div className="hero-content">

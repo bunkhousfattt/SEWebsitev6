@@ -30,11 +30,7 @@ export default function ContactPage() {
   return (
     <>
       <section className="page-hero contact-hero">
-        <HeroVideo
-          label="Aerial drone overlooking a clear turquoise island cove and rocky pine coastline"
-          poster={heroMedia.poster}
-          src={heroMedia.video}
-        />
+        <HeroVideo poster={heroMedia.poster} src={heroMedia.video} />
         <div className="page-hero-overlay page-hero-overlay-strong" />
         <div className="page-hero-content container">
           <p className="eyebrow eyebrow-on-dark">

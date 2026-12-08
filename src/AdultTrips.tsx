@@ -175,11 +175,7 @@ export default function AdultTrips() {
   return (
     <>
       <section className="page-hero adult-hero">
-        <HeroVideo
-          label="Aerial drone flying over snow-dusted alpine evergreen forest canyon slopes"
-          poster={heroMedia.poster}
-          src={heroMedia.video}
-        />
+        <HeroVideo poster={heroMedia.poster} src={heroMedia.video} />
         <div className="page-hero-overlay page-hero-overlay-strong" />
         <div className="page-hero-content container">
           <p className="eyebrow eyebrow-on-dark">Curiosity Is Our Compass</p>

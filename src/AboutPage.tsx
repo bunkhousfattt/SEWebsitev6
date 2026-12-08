@@ -99,11 +99,7 @@ export default function AboutPage() {
   return (
     <>
       <section className="about-hero">
-        <HeroVideo
-          label="Aerial drone orbiting a coastal lighthouse overlooking blue ocean cliffs"
-          poster={heroMedia.poster}
-          src={heroMedia.video}
-        />
+        <HeroVideo poster={heroMedia.poster} src={heroMedia.video} />
         <div className="about-hero-shade" />
         <div className="container about-hero-inner">
           <div className="about-hero-copy">
