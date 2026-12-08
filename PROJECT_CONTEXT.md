@@ -47,9 +47,15 @@
 1. **Use Vite's `BASE_URL` for all public assets:**
    - Never use hardcoded leading slashes like `"/assets/..."` (which break on GitHub Pages by resolving against the root domain instead of `/SEWebsitev6/assets/...`).
    - Always define: `const assets = `${import.meta.env.BASE_URL}assets`` (or helper `const asset = (file: string) => `${import.meta.env.BASE_URL}assets/${file}``).
-2. **Real Photography Only (No AI-Generated Placeholder Images):**
-   - Keep only the brand logo (`public/assets/89cbf.png`), UI `.svg` icons (`public/assets/*.svg`), and real photos located inside `public/assets/real/` and `public/assets/about/`.
-   - Reference real photos with their exact subfolder and case-sensitive lowercase filename.
+2. **Real Photography & Aerial Drone Footage Only (No AI-Generated Placeholder Images):**
+   - Keep only the brand logo (`public/assets/89cbf.png`), UI `.svg` icons (`public/assets/*.svg`), real photos inside `public/assets/real/` and `public/assets/about/`, and real compressed aerial drone hero loops inside `public/assets/videos/`.
+   - Hero aerial drone MP4s (720p H.264, muted, `+faststart`, CC BY 3.0 / CC BY-SA 4.0 from Wikimedia Commons):
+     - `public/assets/videos/hero-home-coast.mp4` — Cliffs of Moher coastal cliffs drone footage (CC BY-SA 4.0)
+     - `public/assets/videos/hero-about-azores.mp4` — São Miguel Island, Azores, Portugal volcanic lagoon drone footage (CC BY-SA 4.0)
+     - `public/assets/videos/hero-youth-forest.mp4` — Whitewater Falls forest canopy drone footage (CC BY 3.0)
+     - `public/assets/videos/hero-adult-alps.mp4` — Karwendel Bavarian Alps drone footage (CC BY 3.0)
+     - `public/assets/videos/hero-contact-catalina.mp4` — Catalina Island, California aerial drone footage (CC BY 3.0)
+   - Reference real photos and videos with their exact subfolder and case-sensitive lowercase filename.
    - Never reference deleted Figma/AI placeholder images (`01b3e.png`, `3cb59.png`, `91627.png`, `91642.png`, `c7326.png`, `de9f4.png`, `ea05d.png`, `hero-turtle-unsplash.jpg`, `outdoor-learning-unsplash.jpg`).
 3. **No Git LFS (`.gitattributes`):**
    - Do not add Git LFS `filter=lfs` rules in `.gitattributes`; GitHub Pages requires standard binary image commits rather than LFS pointer files.

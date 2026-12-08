@@ -2,13 +2,18 @@ import { useEffect, useState } from "react"
 import AboutPage from "./AboutPage"
 import AdultTrips from "./AdultTrips"
 import ContactPage from "./ContactPage"
+import HeroVideo from "./HeroVideo"
 import { type ActivePage, SiteFooter, SiteHeader } from "./SiteChrome"
 import YouthTrips from "./YouthTrips"
 
 const assets = `${import.meta.env.BASE_URL}assets`
 
+const heroMedia = {
+  video: `${assets}/videos/hero-home-coast.mp4`,
+  poster: `${assets}/videos/hero-home-coast-poster.jpg`,
+}
+
 const images = {
-  hero: `${assets}/real/home-sea-turtle.jpg`,
   mission: `${assets}/real/field-learning.jpg`,
   community: `${assets}/real/expedition-forest.jpg`,
   innovation: `${assets}/real/boston-innovation.jpg`,
@@ -115,9 +120,10 @@ function LandingPage() {
   return (
     <>
       <section className="hero">
-        <img
-          alt="A sea turtle swimming through deep blue ocean water"
-          src={images.hero}
+        <HeroVideo
+          label="Aerial drone flight over emerald coastal cliffs and ocean waves"
+          poster={heroMedia.poster}
+          src={heroMedia.video}
         />
         <div className="hero-shade" />
         <div className="hero-inner container">

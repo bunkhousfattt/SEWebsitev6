@@ -1,7 +1,13 @@
+import HeroVideo from "./HeroVideo"
+
 const asset = (file: string) => `${import.meta.env.BASE_URL}assets/${file}`
 
+const heroMedia = {
+  video: asset("videos/hero-about-azores.mp4"),
+  poster: asset("videos/hero-about-azores-poster.jpg"),
+}
+
 const images = {
-  hero: asset("about/travel-overlook-unsplash.jpg"),
   fieldTrip: asset("about/cuba-field-trip.jpg"),
   coastal: asset("about/coastal-learning-unsplash.jpg"),
   kayaking: asset("about/sea-kayaking-unsplash.jpg"),
@@ -93,9 +99,10 @@ export default function AboutPage() {
   return (
     <>
       <section className="about-hero">
-        <img
-          alt="Travelers watching sunset over the ocean and distant mountain silhouettes"
-          src={images.hero}
+        <HeroVideo
+          label="Aerial drone view of a volcanic island lagoon and Atlantic coastline in the Azores"
+          poster={heroMedia.poster}
+          src={heroMedia.video}
         />
         <div className="about-hero-shade" />
         <div className="container about-hero-inner">

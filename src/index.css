@@ -387,10 +387,50 @@
   height: 24px;
 }
 
+/* Hero Video Background & Motion Control */
+.hero-media-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+}
+
+.hero-motion-toggle {
+  position: absolute;
+  right: 20px;
+  bottom: 18px;
+  z-index: 3;
+  padding: 6px 11px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgb(255 255 255 / 28%);
+  border-radius: var(--radius);
+  color: rgb(255 255 255 / 92%);
+  background: rgb(20 37 28 / 62%);
+  backdrop-filter: blur(6px);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background 160ms ease,
+    border-color 160ms ease;
+}
+
+.hero-motion-toggle:hover {
+  background: rgb(20 37 28 / 86%);
+  border-color: rgb(255 255 255 / 55%);
+}
+
 /* Home Hero */
 .hero {
   position: relative;
-  min-height: 480px;
+  min-height: 520px;
   display: flex;
   align-items: stretch;
   overflow: hidden;
@@ -412,17 +452,18 @@
 }
 
 .hero-shade {
+  z-index: 1;
   background: linear-gradient(
     95deg,
-    rgb(20 37 28 / 82%) 0%,
-    rgb(20 37 28 / 50%) 58%,
-    rgb(20 37 28 / 30%) 100%
+    rgb(20 37 28 / 78%) 0%,
+    rgb(20 37 28 / 46%) 58%,
+    rgb(20 37 28 / 24%) 100%
   );
 }
 
 .hero-inner {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   padding-block: 64px 28px;
   display: flex;
   flex-direction: column;
@@ -637,16 +678,20 @@
   line-height: 1.1;
 }
 
-/* Youth & Adult Page Heroes */
+/* Youth, Adult & Contact Page Heroes */
 .page-hero {
   position: relative;
-  min-height: 340px;
-  padding-block: 64px;
+  min-height: 380px;
+  padding-block: 72px;
   display: flex;
   align-items: center;
   overflow: hidden;
   color: var(--color-white);
   background: var(--color-forest);
+}
+
+.contact-hero {
+  min-height: 340px;
 }
 
 .page-hero > img,
@@ -667,24 +712,26 @@
 }
 
 .page-hero-overlay {
+  z-index: 1;
   background: linear-gradient(
     180deg,
-    rgb(20 37 28 / 72%) 0%,
-    rgb(20 37 28 / 66%) 100%
+    rgb(20 37 28 / 64%) 0%,
+    rgb(20 37 28 / 58%) 100%
   );
 }
 
 .page-hero-overlay-strong {
+  z-index: 1;
   background: linear-gradient(
     180deg,
-    rgb(20 37 28 / 76%) 0%,
-    rgb(20 37 28 / 78%) 100%
+    rgb(20 37 28 / 68%) 0%,
+    rgb(20 37 28 / 72%) 100%
   );
 }
 
 .page-hero-content {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1094,16 +1141,17 @@
 }
 
 .about-hero-shade {
+  z-index: 1;
   background: linear-gradient(
     90deg,
-    rgb(20 37 28 / 90%) 0%,
-    rgb(20 37 28 / 58%) 100%
+    rgb(20 37 28 / 86%) 0%,
+    rgb(20 37 28 / 48%) 100%
   );
 }
 
 .about-hero-inner {
   position: relative;
-  z-index: 1;
+  z-index: 2;
 }
 
 .about-hero-copy {
@@ -1542,9 +1590,10 @@
   gap: 20px;
 }
 
-.contact-details h1 {
-  font-size: clamp(36px, 4.4vw, 54px);
-  line-height: 1.05;
+.contact-details h1,
+.contact-details h2 {
+  font-size: clamp(28px, 3.2vw, 38px);
+  line-height: 1.1;
 }
 
 .contact-intro {

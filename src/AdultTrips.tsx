@@ -1,9 +1,14 @@
 import { useMemo, useState } from "react"
+import HeroVideo from "./HeroVideo"
 
 const asset = (file: string) => `${import.meta.env.BASE_URL}assets/${file}`
 
+const heroMedia = {
+  video: asset("videos/hero-adult-alps.mp4"),
+  poster: asset("videos/hero-adult-alps-poster.jpg"),
+}
+
 const images = {
-  hero: asset("real/adult-travelers.jpg"),
   costaRica: asset("real/costa-rica-volcano.jpg"),
   portugal: asset("real/porto-river.jpg"),
   tamarindo: asset("real/tamarindo-sunset.jpg"),
@@ -170,9 +175,10 @@ export default function AdultTrips() {
   return (
     <>
       <section className="page-hero adult-hero">
-        <img
-          alt="Adult travelers sharing a laugh beneath dramatic alpine mountain peaks"
-          src={images.hero}
+        <HeroVideo
+          label="Aerial drone flight over green alpine valleys and peaks in the Bavarian Alps"
+          poster={heroMedia.poster}
+          src={heroMedia.video}
         />
         <div className="page-hero-overlay page-hero-overlay-strong" />
         <div className="page-hero-content container">

@@ -1,9 +1,14 @@
 import { useMemo, useState } from "react"
+import HeroVideo from "./HeroVideo"
 
 const asset = (file: string) => `${import.meta.env.BASE_URL}assets/${file}`
 
+const heroMedia = {
+  video: asset("videos/hero-youth-forest.mp4"),
+  poster: asset("videos/hero-youth-forest-poster.jpg"),
+}
+
 const images = {
-  hero: asset("real/expedition-forest.jpg"),
   costaRica: asset("real/galapagos-turtle.jpg"),
   caribbean: asset("real/beach-travelers.jpg"),
   epicCostaRica: asset("real/costa-rica-volcano.jpg"),
@@ -190,9 +195,10 @@ export default function YouthTrips() {
   return (
     <>
       <section className="page-hero">
-        <img
-          alt="Students and educators walking together along an autumn forest trail"
-          src={images.hero}
+        <HeroVideo
+          label="Aerial drone shot soaring over a lush forest canopy and cascading mountain waterfall"
+          poster={heroMedia.poster}
+          src={heroMedia.video}
         />
         <div className="page-hero-overlay" />
         <div className="page-hero-content container">
