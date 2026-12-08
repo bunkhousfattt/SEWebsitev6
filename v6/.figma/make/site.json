@@ -1,0 +1,15 @@
+{
+  "title": "Scholastic Expeditions — Beyond the Classroom",
+  "description": "Transformative youth and adult educational travel programs built around active learning, deep local knowledge, and real-world field experience.",
+  "language": "en",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "assets/89cbf.png"
+  },
+  "accessibility": {
+    "addBypassLinks": true,
+    "ignoreReducedMotion": false
+  }
+}
