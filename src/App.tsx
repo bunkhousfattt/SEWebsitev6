@@ -33,6 +33,7 @@ const icons = {
   shield: `${assets}/a39f1.svg`,
   graduation: `${assets}/05635.svg`,
   diamond: `${assets}/e7315.svg`,
+  play: `${assets}/c775c.svg`,
 }
 
 type ButtonLinkProps = {
@@ -269,28 +270,46 @@ function LandingPage() {
       </section>
 
       <section className="section-band section-bordered-top">
-        <div className="alumni container">
-          <img
-            alt="Rachel celebrating graduation with fellow alumni"
-            src={images.alumni}
-          />
-          <div className="section-copy">
+        <div className="container">
+          <div className="section-heading">
             <p className="eyebrow">Featured alumni</p>
             <h2>Meet Rachel.</h2>
-            <strong>Costa Rica expedition</strong>
-            <p>
-              Meet Rachel, our featured alumni voice. See for yourself how SE
-              programs can impact your perspective and future in exciting,
-              meaningful ways.
-            </p>
-            <ButtonLink
-              external
-              outline
-              href="https://www.youtube.com/watch?v=chZNDM0-fl8"
-            >
-              Hear from Rachel
-            </ButtonLink>
           </div>
+          <article className="video-feature-card">
+            <div className="video-feature-preview">
+              <img
+                alt="Rachel celebrating graduation with fellow alumni"
+                src={images.alumni}
+              />
+              <span className="video-feature-label">Video Interview</span>
+              <a
+                aria-label="Play Rachel's alumni video on YouTube"
+                className="video-feature-play"
+                href="https://www.youtube.com/watch?v=chZNDM0-fl8"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                <img alt="" aria-hidden="true" src={icons.play} />
+              </a>
+            </div>
+            <div className="video-feature-copy">
+              <p className="eyebrow">Featured Alumni · Costa Rica</p>
+              <h3>Hear From Alumni About The Return</h3>
+              <p>
+                Meet Rachel, our featured alumni voice. Watch her short video
+                interview to see how SE programs shape curiosity, confidence,
+                and your future in meaningful ways.
+              </p>
+              <a
+                className="inline-action-link"
+                href="https://www.youtube.com/watch?v=chZNDM0-fl8"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Watch Rachel&apos;s alumni video interview →
+              </a>
+            </div>
+          </article>
         </div>
       </section>
 

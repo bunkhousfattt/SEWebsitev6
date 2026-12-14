@@ -599,26 +599,6 @@
   line-height: 1.65;
 }
 
-.alumni {
-  display: grid;
-  grid-template-columns: 344px minmax(0, 1fr);
-  align-items: center;
-  gap: 48px;
-}
-
-.alumni > img {
-  width: 100%;
-  height: 300px;
-  border-radius: var(--radius);
-  object-fit: cover;
-}
-
-.alumni strong {
-  color: var(--color-forest);
-  font-size: 14px;
-  font-weight: 700;
-}
-
 .pillar-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1832,11 +1812,6 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .alumni {
-    grid-template-columns: 270px minmax(0, 1fr);
-    gap: 32px;
-  }
-
   .video-feature-card {
     grid-template-columns: 1fr;
   }
@@ -1968,7 +1943,6 @@
   .pillar-grid,
   .program-grid,
   .adult-program-grid,
-  .alumni,
   .about-connections-heading,
   .about-tribe-heading,
   .about-connection-list,
@@ -1981,8 +1955,7 @@
     grid-template-columns: 1fr;
   }
 
-  .destination-card > img,
-  .alumni > img {
+  .destination-card > img {
     height: 240px;
   }
 
